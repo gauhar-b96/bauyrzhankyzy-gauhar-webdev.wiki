@@ -21,6 +21,6 @@ Heroku App: https://bauyrzhankyzy-gauhar-webdev.herokuapp.com/
 
 Assignment: https://bauyrzhankyzy-gauhar-webdev.herokuapp.com/assignment/
 
-Project: https://poetryparadise.herokuapp.com/
+Project:    https://poetryparadise.herokuapp.com/
 
 
